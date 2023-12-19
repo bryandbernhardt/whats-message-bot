@@ -16,6 +16,9 @@ pyenv install 3.13.0a1
 # Definir versão python
 pyenv local 3.13.0a1
 
+# Iniciar ambiente virtual isolado
+poetry shell
+
 # Instalar dependências
 poetry install
 
