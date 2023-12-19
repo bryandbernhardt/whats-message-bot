@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "whatsmessage-bot"
+version = "0.1.0"
+description = ""
+authors = ["AB Company"]
+readme = "README.md"
+packages = [
+  {include = "whatsmessage_bot", from = "src"},
+  {include = "view", from = "src/whatsmessage_bot"},
+  {include = "model", from = "src/whatsmessage_bot"},
+  {include = "controller", from = "src/whatsmessage_bot"},
+]
+
+[tool.poetry.scripts]
+dev = 'src.whatsmessage_bot.main:start'
+
+[tool.poetry.dependencies]
+python = "^3.12"
+selenium = "^4.16.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
